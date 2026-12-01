@@ -223,7 +223,7 @@ int main() {
     loadData(parts, pc, projects, rc);
 
     do {
-        cout << "\nROBOTICS CLUB SYSTEM\n"
+        cout << "===\nROBOTICS CLUB SYSTEM\n==="
              << "1. Add Part\n2. View Inventory\n"
              << "3. Register Project\n4. View Projects\n"
              << "5. Audit Part\n6. Search Part\n"

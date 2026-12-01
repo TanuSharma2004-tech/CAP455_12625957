@@ -734,6 +734,6 @@ int main() {
     } while (choice != 10);
 
     cleanup();
-    cout << "All dynamically allocated memory released.\n";
+    cout << "==All dynamically allocated memory released.\n==";
     return 0;
 }
