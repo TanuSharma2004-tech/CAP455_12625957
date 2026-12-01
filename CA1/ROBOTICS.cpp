@@ -3,7 +3,7 @@
 using namespace std;
 
 const int MAX_ITEMS = 50;
-
+//enum is used for catogory of parts
 enum ComponentCategory { ELECTRONICS, HARDWARE, POWER };
 
 class Part {
